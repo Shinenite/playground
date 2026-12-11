@@ -11,7 +11,7 @@ created: 2026-09-26
 
 Technically this was more of a 2025 game, but I did chip away at perfecting some of the games in 2026, too! 
 
-It had been one of my most anticipated indie games for a long time, so I'm glad to have finally played it :)
+It had been one of my most anticipated indie games for a long time, so I'm glad to have finally played it :) I love how it created it's own atmosphere, but of course the Rhythm Heaven influence is very palpable! It was a really good experience, though I was very sad how quickly it ended. Not that it's a critique in any way! With as small of a dev team as theirs and the custom engine, it only makes sense.
 
 # Tunic
 
@@ -93,3 +93,43 @@ As I recieved my [VA-11 HALL-A Design Works](https://www.lostincult.co.uk/va11ha
 Still currently in progress in playing, but it's been such a comforting experience. Same as FFX, I have had this long-time fond-ness for this game, despite not having played it in forever, and I absolutely see why.
 
 Despite being just at the beginning of the game, it feels like I've been here before, like I've known these characters forever, and it's just... comfortable and fun. The world is so compelling and the characters are great. 
+
+# Outer Wilds (incomplete)
+
+This game has been on my "oh I should play it" list for ages as I've heard many goof things, and I have begun it... but I have not made too much progress and currently haven't played it in a while.
+
+I hope I can get back to it, as the mystery is indeed intriguing and I bet that when I get it all figured out and know what to do, it'll be a great payoff. But I guess the spaceship controls just aren't my friend and having to redo everything from scratch does annoy me a little, so I can never get myself to play for too long!!
+
+But I do want to 
+# Cook, Serve, Delicious: Remustard! (Demo)
+
+Cook, Serve, Delicious is another one of my niche indie game series faves, so it was interesting to see how the newest entry is coming along in the demo!
+
+I think of all the games in the series, the first had the most charm in its ability to build your own thing, so it's cool to see that with a fresh coat of paint and also music from each of the games in the series as an option. 
+
+Other than that, it was just the same old, but that's not a bad thing! I couldn't get used to the handwritten font though, but it's good the options had a toggle for it.
+# Stanley Parable Ultra Deluxe Edition (incomplete..ish)
+
+I'd played the original ages back, around in the late 2010s, so when I saw there is an apparent remake, I grabbed it a while back on sale.
+
+I'm not much of a completionist, but I am still in progress of trying to see all the new additions and layers the game has added, though whether I will complete said progress, I am unsure of... 
+
+Nevertheless! This game really is a fun concept and I love how self aware it is. ESPECIALLY the new content. Hearing the narrator talk about all the good feedback the game got and how now it needed New Content with such self awareness and further commentary on the current state of games and remakes was such a highlight.
+
+I just think it's fun when games can be so artful and self aware of themselves. It's a great use of the medium, in my opinion!! I hope I do actually go through it ALL, as that'd be fun, I think.
+# Milki Delivery
+
+This year I've begun making video reviews for So Many Games, and while thus far I've not played any games that I've done a video review for, this one ended up being the first, and as a complete accident, too! I needed to grab footage for the video, expecting to play maybe the first 20 minutes of the game, at the most.... aaand the next thing I knew I had spent 2 whole hours playing the game.
+
+After those two hours, I also wanted to actually FINISH the game. So I did.
+
+To preface, I'm not "huge" on cozy/wholesome games. For some reason, my association with them is that most of them have gameplay specifics that I don't really vibe with (coughs, see [[games i played in 2026#Tomodachi Life Living The Dream|Tomodachi Life: LTD]]), so I often just see these games and think, sure, it looks neat, but I probably will end up feeling too pressured to be creative or something and I don't really care for that. Or they do focus on some main gameplay genres I don't vibe with (platforming and certain puzzle types).
+
+I'm glad that this game proved me wrong! I loved the gameplay loop -- it drops you in seamlessly and it's so easy to grasp, but it doesn't become too complicated and it doesn't require you to be super creative with it. I never felt too challenged or overwhelmed, which I really needed.
+
+Funnily enough, my biggest reflection on this game was that I wish I had excuses to just boot up some games I think look interesting and just PLAY them. I think I put up so many barriers for myself, and somehow this one broke it so easily. It was very pleasant.
+
+And same as the review written by my fellow SMG staff member said, the game is a great thought piece on bits of environmentalism and what it means to be a part of a community and everyone building on one another's strengths. The story altogether is very sweet and I really felt my heart fill up with emotion over the ending, too! 
+
+All in all. Lovely bit of 4-5 hours spent. Gorgeous art, too!!
+
