@@ -78,7 +78,37 @@ MY MOST ANTICIPATED SWITCH GAME SINCE EVER!!!! I absolutely am over the moon tha
 
 Unfortunately for me, this is also the first rhythm heaven game I've decided I would go for all perfects on. The one with the most lengthy minigames. Yes.
 
-But honestly. It's a lot of fun. I should do all perfects in other games, too. 
+But honestly. It's a lot of fun. I should do all perfects in other games, too, someday... 
+
+But... as of December 2026, I've done it! I got all perfects in this game. And I'm so happy about it. It's really gratifying!! 
+
+And the way I got it was really memorable, too. I'd not touched the game for a couple months but decided that I would pick it back up to get the last (what I thought, at least. this is foreshadowing.) games to Perfect. What I had left, I thought, was Remixes 17, 18 and 20, as well as Yum Bot Factory 2.
+
+Somehow after a first warm up day, I knocked out Remix 17 (love the song!). The game cycled through only the games I mentioned above. 
+
+The next night, Remix 18 got a perfect after a few misses on that last cue. (so frustrating) once again, the game just cycled through Remix 20, 18, and Yum Bot Factory. 
+
+The night after that, Remix 20 (cool, fun to do all the games) and Yum Bot Factory 2 (my nemesis, I hate it!) remained. Somehow I managed to get Remix 20 in one set of 3 tries, but it was satisfying. 
+
+One game remained, my nemesis. I thought I'd be stuck there forever.
+
+Somehow, on the third try, I did it. Relief. My Nemesis has Been Defeated. How satisfying. I can't wait to see what happens when you have all the perfects done! 
+
+... 
+
+"Attempt a perfect on Remix 5" 
+
+... I forgot that I still had that one too. The game's RNG had been skipping over it the past nights I played! 
+
+I felt a bit defeated, but I went at it. The bug catching game rhythm in that one is evil. The song's a banger, though, so I can forgive it somewhat. 
+
+A few sets of 3 tries later, I took a break to read the bonuses for all my hard earned perfects, and then attempted the remix 5 for the probably 10th time. I really wanted all the perfects right then. That night. 
+
+And.... I did it!
+
+Even with the plot twist, I managed it. Hooray :D
+
+(I still hate Yum Bot Factory 2, though.) 
 # Deltarune Chapter 5
 
 Toby Fox cooking as usual! I've always been more in the casual camp of Deltarune fans, but nevertheless it was a good time. Unfortunately, I am a platformer hater, so I struggled HARD with some of the gameplay in this one. But nevertheless, the story is shaping up well and I'm excited for the rest. And I also got to go deep in the fan theories on youtube for a while after which was fun lol
@@ -133,3 +163,20 @@ And same as the review written by my fellow SMG staff member said, the game is a
 
 All in all. Lovely bit of 4-5 hours spent. Gorgeous art, too!!
 
+# STEP THEATER
+
+Being a rhythm heaven adjacent rhythm game fan is so nice these days. I love to see more games have a take on the "subgenre". 
+
+However... I'm playing this game with the intent of doing a review for So Many Games, and I gotta say I'm kind of surprised at how I didn't end up enjoying this game, but at least it makes it easier for me to muse on.
+
+Visually, the game is really nice, and the more storytelling approach to the game is very unique and it was cool to see.
+
+But, to be honest, as a rhythm game, it has a lot of room to improve. It's just not polished and consistent enough to be fun, for me, as someone who is a veteran and is more picky to these sorts of things.
+
+I really wanted to like it, but I think I'd only really recommend it for people who are looking for something with charm, but not really for a rhythm game experience, unfortunately.
+
+# Soul Of Sovereignty (Chapter 4)
+
+To be honest, anything I could say in detail would be spoilers, but what I can say is that whatever expectations I ever have about the story beats in the game are NEVER what I actually expect, and the themes and the plot is coming together so well, it is simply a delight and one of the best VNs I've ever played, period. Even if it isn't finished yet!
+
+Support small indie creators. Play this game. Get it [now](https://gigidigi.itch.io/soulsov). It does not disappoint. If you think you know what to expect. No you don't! And enjoy the ride.
