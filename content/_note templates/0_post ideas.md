@@ -5,7 +5,7 @@ tags:
 created: 
 modified:
 ---
-- finish [[games i played in 2026]]
+- finish [[🎮games i played in 2026]]
 - make a portfolio archive
 	- xenoblade tarot project
 	- flow

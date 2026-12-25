@@ -40,20 +40,16 @@ Oh Well.
 
 Mayhaps in the future this project will turn into it’s own little sub-section! I could see that happening, also.
 
-## _TLDR_ in a video format
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/L0u0VwBdydY?si=hE15DZc7d49KBRKK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 # How it’s _going_
 
 Here’s the list of things I have done thus far… but honestly. I am not keeping up very much with this. Why? Because a lot of these… I started doing by themselves. Eventually. Some have very detailed pages on what’s what, while some will be. To The Point.
 
-1. [[LinkedIn Plans]] 
+1. [[LinkedIn Plans (2025)]] 
 2. [[seek mentorship]] 
 3. [[socialize for collaborations]] 
 4. [[Print Knowledge share]]
 5. market research (basically) (i’m working on it)
-6. [[creative direct a project]] aka [[Tenna Project]] (in progress)
+6. [[creative direct a project]] aka [[TV Time Game Guide]] (in progress)
 7. [[brainstorm digital garden notes]] 
 8. Actually Publish My [Latvian Gaming Memoirs](https://lainesdesigned.com/work/latvian-gaming-memoirs.html) Book. (this is not happening for a while.)
 9. [[video game manual retrospective video|make a long form video]]

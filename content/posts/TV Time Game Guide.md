@@ -1,5 +1,5 @@
 ---
-description: "also known as TV Time: Game Guide"
+description: also known as Tenna Project internally
 draft: false
 tags:
   - behind-the-scenes

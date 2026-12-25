@@ -15,7 +15,7 @@ Okay. Enough yapping.
 - Rewrote some bits of the homepage
 - Added a “did this hold up?” to [[strategy (for social media content)]] 
 - Updated [[digital cleaning (zine)]] with a plug to the zine.. ooo…
-- Redid [[avoidance journey]] because I am not really actively doing it anymore and moved under [[behind-the-scenes]] cause it doesn’t deserve to be a main section anymore sorry. (but did also do some musing on [[LinkedIn Plans]])
+- Redid [[avoidance journey]] because I am not really actively doing it anymore and moved under [[behind-the-scenes]] cause it doesn’t deserve to be a main section anymore sorry. (but did also do some musing on [[LinkedIn Plans (2025)]])
 - Added [[creative direct a project]] and [[video game manual retrospective video]]
 - To be honest none of these changes are massive and writing is hard but dammit I’m determined to make this place feel more alive for my own sake. 
 - Updated Quartz to 4.5.2 (which involved. so much more troubleshooting than you’d expect. **DON’T ABANDON YOUR REPOS FOR A YEAR!!!**)

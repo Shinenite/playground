@@ -11,7 +11,7 @@ The first issue a book designer faces with every new project: you have the conte
 
 I’ve done it all. Manually, through Find/Change, but none of it feels like it really catches EVERYTHING.
 
-You could argue of course that not everything /needs/ to be caught, but I like to know at least as a baseline. Still, as  I’ve been deep at work for [[Tenna Project]], I found myself with a long manuscript draft to work, and after pulling some hairs out, I finally went and made a folder in my script list, called, *Style Prep*. Below you’lll find what it includes and how it is used!
+You could argue of course that not everything /needs/ to be caught, but I like to know at least as a baseline. Still, as  I’ve been deep at work for [[TV Time Game Guide]], I found myself with a long manuscript draft to work, and after pulling some hairs out, I finally went and made a folder in my script list, called, *Style Prep*. Below you’lll find what it includes and how it is used!
 
 # What Scripts are included in *Style Prep*?
 

@@ -153,7 +153,7 @@ This year I've begun making video reviews for So Many Games, and while thus far 
 
 After those two hours, I also wanted to actually FINISH the game. So I did.
 
-To preface, I'm not "huge" on cozy/wholesome games. For some reason, my association with them is that most of them have gameplay specifics that I don't really vibe with (coughs, see [[games i played in 2026#Tomodachi Life Living The Dream|Tomodachi Life: LTD]]), so I often just see these games and think, sure, it looks neat, but I probably will end up feeling too pressured to be creative or something and I don't really care for that. Or they do focus on some main gameplay genres I don't vibe with (platforming and certain puzzle types).
+To preface, I'm not "huge" on cozy/wholesome games. For some reason, my association with them is that most of them have gameplay specifics that I don't really vibe with (coughs, see [[🎮games i played in 2026#Tomodachi Life Living The Dream|Tomodachi Life: LTD]]), so I often just see these games and think, sure, it looks neat, but I probably will end up feeling too pressured to be creative or something and I don't really care for that. Or they do focus on some main gameplay genres I don't vibe with (platforming and certain puzzle types).
 
 I'm glad that this game proved me wrong! I loved the gameplay loop -- it drops you in seamlessly and it's so easy to grasp, but it doesn't become too complicated and it doesn't require you to be super creative with it. I never felt too challenged or overwhelmed, which I really needed.
 
