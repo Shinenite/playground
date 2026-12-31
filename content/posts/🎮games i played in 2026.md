@@ -4,23 +4,31 @@ draft: false
 tags:
   - "#musings"
 created: 2026-09-26
+modified: 2026-12-31
 ---
- People usually make threads like this on social media, but I thought, why not on here?
+ People usually make threads like this on social media, but I thought, why not on here? 
 
-# Bits & Bops
+I don't particularly care to rank games, but I did mark those stood out to me the most with a 🔶 if it came out in 2026, 🔷if it is an older game that I played in 2026.
+
+The order is in a chronological order, but no particular timeframes attached beyond the "first time played" during the year. 
+
+# 🔷 Bits & Bops
 
 Technically this was more of a 2025 game, but I did chip away at perfecting some of the games in 2026, too! 
 
 It had been one of my most anticipated indie games for a long time, so I'm glad to have finally played it :) I love how it created it's own atmosphere, but of course the Rhythm Heaven influence is very palpable! It was a really good experience, though I was very sad how quickly it ended. Not that it's a critique in any way! With as small of a dev team as theirs and the custom engine, it only makes sense.
 
-# Tunic
+I love how cohesive the game is, and how it flawlessly captures what it is trying to be. I really should get around to perfecting all the games, but I'm about halfway finished, at the moment.
+
+# 🔷Tunic
 
 After mentioning it in [[video game manual retrospective video]], I wanted to keep my word and actually play it and oh my god, it was EASILY one of my most standout experiences gaming this year. 
 
 Played it together with my partner, who was far better at the combat, while I managed to do most of the puzzle related stuff. It was so much fun. 
 
 I also simply adore the fact that I ended up using PAPER to do NOTES. I love it.
-# Raccoin: Coin Pusher Rougelike
+
+# 🔶Raccoin: Coin Pusher Rougelike
 
 My inner 10 year old playing coin pusher mobile apps on her phone was so happy when this game came to be. I'd actually played it in 2025 at gamescom too, but with as many mechanics as it has the demo did not do it justice. 
 
@@ -34,11 +42,15 @@ Again, more of an on-and-off game for me, though whenever I do get the itch I am
 
 Unfortunately, I have not gotten past the first.. 5ish hours of the game. I'd love to, but I haven't had the time! I hope to fix this sometime, though.
 
-# Xenoblade Chronicles Definitive Edition Switch 2 
+# 🔸Xenoblade Chronicles Definitive Edition Switch 2 Edition
 
-Hey, this technically barely counts, but I can't NOT include my favorite game ever getting NEW VOICE ACTING ADDED INTO IT AFTER MORE THAN A DECADE!!! Absolutely surreal. Thanks monolith soft.
+Hey, this technically barely counts, but I can't NOT include my favorite game ever getting NEW VOICE ACTING ADDED INTO IT (THE HEART TO HEARTS!!!!!!!!!!!!!) AFTER MORE THAN A DECADE!!! Absolutely surreal. Thanks monolith soft. 
 
-# Final Fantasy X (PS2)
+It's funny because the quality of the voice acting is a little all over the place, but unfortunately I love it anyways, especially given that some of the VAs in this game are NOT in the video game voice actor scene at all. So I'm giving them some slack. And it was just, I dunno, really heartwarming that they did that. My biggest disappointment in the original XBCDE release WAS the lack of voice acting in the Heart-to-Hearts, so, thanks.
+
+(the 🔸 mark is very biased, but I will take take advantage of the fact that technically my favorite game of all time is a 2026 (re)release lol. That is why it is a smaller one. Cause it doesn't reallt count. BUT IT DOES, IN MY HEART.)
+
+# 🔷 Final Fantasy X (PS2)
 
 This has been on my replay list forEVER as the first time I played it was back in, like... 2013, or something. It has remained very fondly in my heart, but after that much of a time, obviously, I had practically forgotten everything about the story, which made this replay all the better.
 
@@ -66,19 +78,21 @@ I was wrong.
 
 But, in the end, the time I had with the game was very passionate, but ultimately short. Yes, it was fun to put all my blorbos together. No, I do not think I should be forced to make everything myself. Nintendo, why do you take these fun games and make the player do everything. I don't play games to be creative, that's what my hobbies and job is for!!!!!
 
-# Splatoon Raiders
+# 🔶Splatoon Raiders
 
 Absolute treat. I love Salmon Run, and having it in this numbers-go-big format is absolutely fun. I probably should do more of the post-game, but nevertheless, I had a really good time with it.
 
 Also, I love Deep Cut.
 
-# Rhythm Heaven Groove
+# 🔶 Rhythm Heaven Groove
 
 MY MOST ANTICIPATED SWITCH GAME SINCE EVER!!!! I absolutely am over the moon that there is a new entry in the series. The soft-reboot vibe is really cool, and the amount of games is staggering.
 
 Unfortunately for me, this is also the first rhythm heaven game I've decided I would go for all perfects on. The one with the most lengthy minigames. Yes.
 
-But honestly. It's a lot of fun. I should do all perfects in other games, too, someday... 
+But honestly. It's a lot of fun. (I should do all perfects in other games, too, someday...) 
+
+## The Journey to Perfecting All Minigames
 
 But... as of December 2026, I've done it! I got all perfects in this game. And I'm so happy about it. It's really gratifying!! 
 
@@ -112,7 +126,7 @@ Even with the plot twist, I managed it. Hooray :D
 # Deltarune Chapter 5
 
 Toby Fox cooking as usual! I've always been more in the casual camp of Deltarune fans, but nevertheless it was a good time. Unfortunately, I am a platformer hater, so I struggled HARD with some of the gameplay in this one. But nevertheless, the story is shaping up well and I'm excited for the rest. And I also got to go deep in the fan theories on youtube for a while after which was fun lol
-# To The Moon
+# 🔷 To The Moon
 
 This has been in my steam library forever and I've always heard good things about this game from my longtime mutuals [Enkou](https://bsky.app/profile/sirenoa.bsky.social) and [Rin](https://bsky.app/profile/rinkara.me). While on sick leave, I finally sat down and played it and it was SUCH a good experience. I loved the light gameplay elements, and the story it told. I very much would like to play the other games in the series too, but I'm waiting on a sale first, lol.
 
@@ -130,7 +144,8 @@ This game has been on my "oh I should play it" list for ages as I've heard many 
 
 I hope I can get back to it, as the mystery is indeed intriguing and I bet that when I get it all figured out and know what to do, it'll be a great payoff. But I guess the spaceship controls just aren't my friend and having to redo everything from scratch does annoy me a little, so I can never get myself to play for too long!!
 
-But I do want to 
+But I do want to.
+
 # Cook, Serve, Delicious: Remustard! (Demo)
 
 Cook, Serve, Delicious is another one of my niche indie game series faves, so it was interesting to see how the newest entry is coming along in the demo!
@@ -138,6 +153,7 @@ Cook, Serve, Delicious is another one of my niche indie game series faves, so it
 I think of all the games in the series, the first had the most charm in its ability to build your own thing, so it's cool to see that with a fresh coat of paint and also music from each of the games in the series as an option. 
 
 Other than that, it was just the same old, but that's not a bad thing! I couldn't get used to the handwritten font though, but it's good the options had a toggle for it.
+
 # Stanley Parable Ultra Deluxe Edition (incomplete..ish)
 
 I'd played the original ages back, around in the late 2010s, so when I saw there is an apparent remake, I grabbed it a while back on sale.
@@ -147,7 +163,7 @@ I'm not much of a completionist, but I am still in progress of trying to see all
 Nevertheless! This game really is a fun concept and I love how self aware it is. ESPECIALLY the new content. Hearing the narrator talk about all the good feedback the game got and how now it needed New Content with such self awareness and further commentary on the current state of games and remakes was such a highlight.
 
 I just think it's fun when games can be so artful and self aware of themselves. It's a great use of the medium, in my opinion!! I hope I do actually go through it ALL, as that'd be fun, I think.
-# Milki Delivery
+# 🔶 Milki Delivery
 
 This year I've begun making video reviews for So Many Games, and while thus far I've not played any games that I've done a video review for, this one ended up being the first, and as a complete accident, too! I needed to grab footage for the video, expecting to play maybe the first 20 minutes of the game, at the most.... aaand the next thing I knew I had spent 2 whole hours playing the game.
 
@@ -175,7 +191,7 @@ But, to be honest, as a rhythm game, it has a lot of room to improve. It's just 
 
 I really wanted to like it, but I think I'd only really recommend it for people who are looking for something with charm, but not really for a rhythm game experience, unfortunately.
 
-# Soul Of Sovereignty (Chapter 4)
+# 🔶Soul Of Sovereignty (Chapter 4)
 
 To be honest, anything I could say in detail would be spoilers, but what I can say is that whatever expectations I ever have about the story beats in the game are NEVER what I actually expect, and the themes and the plot is coming together so well, it is simply a delight and one of the best VNs I've ever played, period. Even if it isn't finished yet!
 
