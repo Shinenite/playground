@@ -251,6 +251,18 @@ plugins:
     layout:
       position: left
       priority: 45
+      display: desktop-only
+  - source: github:quartz-community/recent-notes
+    enabled: true
+    options:
+      title: Posts
+      limit: 3
+      showTags: false
+      linkToMore: "posts"
+    layout:
+      position: afterBody
+      priority: 5
+      display: mobile-only
   - source: github:quartz-community/spacer
     enabled: true
     options: {}
