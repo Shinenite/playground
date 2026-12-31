@@ -126,9 +126,42 @@ Even with the plot twist, I managed it. Hooray :D
 # Deltarune Chapter 5
 
 Toby Fox cooking as usual! I've always been more in the casual camp of Deltarune fans, but nevertheless it was a good time. Unfortunately, I am a platformer hater, so I struggled HARD with some of the gameplay in this one. But nevertheless, the story is shaping up well and I'm excited for the rest. And I also got to go deep in the fan theories on youtube for a while after which was fun lol
-# 🔷 To The Moon
+# 🔷 To The Moon Series
 
-This has been in my steam library forever and I've always heard good things about this game from my longtime mutuals [Enkou](https://bsky.app/profile/sirenoa.bsky.social) and [Rin](https://bsky.app/profile/rinkara.me). While on sick leave, I finally sat down and played it and it was SUCH a good experience. I loved the light gameplay elements, and the story it told. I very much would like to play the other games in the series too, but I'm waiting on a sale first, lol.
+**While I don't necessarily explicitly mention any spoilers, I do imply some, so beware reading my thoughts below if you don't want any spoilers!**
+## To The Moon
+
+This has been in my steam library forever and I've always heard good things about this game from my longtime mutuals [Enkou](https://bsky.app/profile/sirenoa.bsky.social) and [Rin](https://bsky.app/profile/rinkara.me). While on sick leave, I finally sat down and played it and it was SUCH a good experience. I loved the light gameplay elements, and the story it told. I very much intend to play the rest of the series, just had to take a break first to catch a sale!
+
+I really do adore the way games can tell stories and this really was a wonderful proof of that. I loved it.
+
+## Finding Paradise
+
+What a great episode 2 to the series!!! I cried REALLY hard at the ending. I think having family members who are deep in regret about their choices really made me want to share this with them, honestly, but it is too bad that they do not speak English :( But it was so moving thinking of them when finishing the game up.
+
+It also flew by, honestly! I know these games aren't meant to be long, but damn, I love that I was able to just sit down and play this in a sitting over an evening. Good stuff.
+
+I also did realize after I should have played the minisodes and Bird Story first but whoops. I did not. I will after, though!
+
+## Impostor Factory
+
+Such an interesting third game in the trilogy given I did NOT catch the twist until it happened. I wondered why they'd chosen to focus on all new characters.. and then it hit...
+
+And it's interesting, really, how it does showcase the perfect ending, and yet, it didn't feel very emotional. It was sweet, but knowing it wasn't the truth, just kind of. Didn't make it impactful. And I believe that was done on purpose, so this isn't a criticism.
+
+While not as emotionally impactful as the other games thus far, I think this was a great way to build upon the characters, though. I also do once again appreciate the highlight of illnesses and disabilities. It is wonderful. 
+
+## Just a To The Moon Series Beach Episode
+
+I do not want to press esc to leave.
+
+See, I saw this coming since like the second game, and yet, still. God. Damn it. I love the exploration of doomed relationships in media a LOT but goddamn it. The way this one was so on the nose. 
+
+And also thinking back to Impostor Factory. 
+
+Damn, man.
+
+I hated this (affectionate). 
 
 # VA-11 HALL-A
 
@@ -137,6 +170,8 @@ As I recieved my [VA-11 HALL-A Design Works](https://www.lostincult.co.uk/va11ha
 Still currently in progress in playing, but it's been such a comforting experience. Same as FFX, I have had this long-time fond-ness for this game, despite not having played it in forever, and I absolutely see why.
 
 Despite being just at the beginning of the game, it feels like I've been here before, like I've known these characters forever, and it's just... comfortable and fun. The world is so compelling and the characters are great. 
+
+UPDATE: I have now finished the game and the point made above still stands!!! I do think that generally I'm not as much of a person who this resonates with compared to the very loyal fans of this game, however, I really enjoyed it nevertheless. It's so easy to get immersed in. AND now I can feel better reading the Design Works vs feeling like I barely remember anything lol 
 
 # Outer Wilds (incomplete)
 

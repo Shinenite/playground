@@ -11,5 +11,5 @@ Inspired by [[TV Time Game Guide]] which I am doing for [[creative direct a proj
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/U76hsTwVWCg?si=k_xBNbtmkD2zasvE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-I actually have decided that I want to more actively do videos in 2026 altogether, so I hope this is the first of many!
+This video also ultimately got me to play Tunic which was one of my favorite games in [[🎮games i played in 2026#🔷Tunic]]. Love to see it!
 
